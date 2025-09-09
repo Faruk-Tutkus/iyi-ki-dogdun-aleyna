@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en" >
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1"/>
+  <title>İyi ki Doğdun Aleyna</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/meyer-reset/2.0/reset.min.css">
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body> 
+<canvas id="confetti"></canvas>
+<div class="text" aria-live="polite">
+  <h1>Happy Birthday!</h1>
+  <p>ALEYNA</p>
+</div>
+<div class="music-box">
+  <input type="checkbox" id="music" aria-label="Play birthday music" aria-controls="player">
+  <label class="music" for="music"><span class="music-text">Tap to Play</span></label>
+  <audio id="player" preload="auto" loop>
+<source src="music.mp3" type="audio/mpeg"/>
+</audio>
+<div class="box-inside">
+  <div class="ballerina">
+      <div class="head"></div>
+      <div class="skirt"></div>
+      <div class="legs"></div>
+      <div class="right-arm"></div>
+      <div class="left-arm"></div>
+  </div>
+<div class="inner"></div>
+</div>
+<div class="box"></div>
+<div class="shadow"></div>
+</div>
+<div class="balloons" aria-hidden="true">
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  <span></span>
+  </div>
+<div id="release-gate" aria-live="polite" role="dialog" aria-modal="true" hidden>
+  <div class="gate-content">
+    <div class="gate-lock" aria-hidden="true">🔒</div>
+    <h2>10 Eylül 2025'te açılacak</h2>
+    <p id="countdown" class="gate-countdown">00g 00s 00d 00s</p>
+  </div>
+  <noscript>
+    Bu sayfa 10/09/2025 tarihinden önce görüntülenemez. Devam etmek için JavaScript'i etkinleştirin.
+  </noscript>
+</div>
+<!-- partial -->
+  
+  <script src="index.js"></script>
+</body>
+</html>
